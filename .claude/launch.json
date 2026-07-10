@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Vektor Engineering Doc",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "7891", "--directory", "/Users/arpibaghel/Documents/Workspace"],
+      "port": 7891
+    }
+  ]
+}
